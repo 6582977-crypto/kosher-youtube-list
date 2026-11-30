@@ -1,23 +1,77 @@
 {
   "channels": [
-    { "id": "UCANGrrQ-I433RmIUcUPXl8A", "name": "מכון מאיר" },
-    { "id": "UC4Y96jzMStUnAFRVaoHIFsg", "name": "הידברות TV" }
+    {"id": "UCb7OyeBjX_e8KitCoFG_U_A", "name": "הרב שלמה חסן – שמחה בלב", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/P-uHTL9qWX-Ej6FpAGbMWRtVFXkNMCugSY0nxtElcGk480YGPJz_hWBdWj93bhn8dL5UR15O=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCzqiIOm_TUH0lG3pwlbMkyA", "name": "הידברות", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kdm_rBgQIfLEzAArdfmr3qMVDrNpwxja9ISA5mZ8afxQ=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCP8gwVljbOwSfO-Qs8zR7VA", "name": "ענפים – הרב יגאל כהן", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/f0AN3zhTykswx3W5Wyr1TAAw4hRo86m5IiaDEHOl4dPS7UrZFucAX_KaSr5FS4VGg8T80DJT=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCQDDeGFnMl4Wj7QogO_5Gvg", "name": "הרב זמיר כהן", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/V0iA70l4c-eq20i9AiOvJgFhngNBDtKLq_7AQesAYKddOB0OEJIKdjmvoxESeHbBBgsBhWvJ5w=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCWhpaPTM8butPDcahewZ-1w", "name": "הרב אמנון יצחק", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/gbx-F3BbwlAKbQ0HgoSAUDl1ygPDI2hGf9cQmOH-fKY13-J20mmjeZefYrTgr2vV0mb_n4Uv6jw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UC-YZn7tIQ4nkBwXkC0QA9Fg", "name": "הרב יצחק פנגר", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/_aI_2Zn7wvBLLVI7TEtqhBTz3SpB-8gUVoiUKBSCoMrJHLw9XJK6EoetpjrdoSi8uEXLO-XKBgU=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCSzgpXBkBeQEI7gE_KoTMhQ", "name": "הרב שלום ארוש", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/0nzImd3oE-J2XTRzwJCsh9apzyZ08_DCnzYlDodiG9BZSDNhLo2S8HmPDjjSVwhOAkRl-dhZwg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCgZq8-7qvN9BgUm16CcELZw", "name": "הרב אליהו עמר", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/LUiHRKkpZVKlUUX9NP_LN1GDu5cuCdaiaE8-drJ-tMC6nL1SkZxeJ0hQv9KsSKixLDwsz-1atg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UC1BIlJW-jVw_EUnj0p-LIgQ", "name": "הרב שניאור אשכנזי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/umKOrRiqtmpgrT7fdDQiGQ1kMT_JVU80_m1iWRJQRBA99ayeeGvMdvdwiuOYAAuc2Tvhsb4yjw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCytyrwflcmNtHUpRbL1FIGw", "name": "הרב רונן שאולוב", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/8w_TkGREUpM7gank0I0HurtVn9Wzi8UWj2KrY1C44xnvGHUnA0DK2-lmmY3M20qi4P0Jc0XY=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCY_RXl0nXVp4w3VpEwsNhUg", "name": "הרב יוסף מזרחי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/fbBDgvQzl6Qpk3KPe4n9E8tCQh_w84ELZWgTUZ36kuK-suDFrqX509d0818xORBtDF6ubQfz=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCLlBotitx4zAGffm_Wdh7Bg", "name": "הרב מאיר אליהו", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kEwSwkN9N95ePG-wSR058b8dKaeMyRkmP0ZelowTkVRng=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCZsfOFgG1AePi0dxOygb8Ng", "name": "הרב אהרן לוי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/SsU0L-zx2fNleNBCdy06BhJtRqnx7J5HPLUfTPMAlZjqLblrj6pbWd8J4_3DZba6kEQ7n61DT_w=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCquUwXjqWqZT8_N2T8VTDvA", "name": "הרב ארז משה דורון", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/W8vGfzjormpyWYsRDm1opX10BSMaRJlzJLNH8WnE76Esf2e5fInJ676rbOgaE4oui9GDT0BCs2M=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCl1JXo-MwQD1gf9pTyAVy4A", "name": "הרב שמואל אליהו", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/FxC9iYEVZ2zPMfBpioj4U68RD5qCfNWiFtiSErzeMg8rDe8lEzOyUujfmEKtIcyFKsp5k1vtVA=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCP79eU_7Mky-_p2kSA8PGMQ", "name": "הרב שלמה אבינר", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_l22JagqPArmlpRdVuEhVb_c_6uoqAOC8zXeuNa2vz8T4k=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCsD1AZVfS5YI8ZBbt7ErApQ", "name": "הרב יוני לביא", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/8Pq4z5rSSWKcwMk2B_veyUYveixeUhnqwY_10-2gO9I7YbA2gVTA7h4_40sbeO6P2Ldnq_eN=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCgHjNa8i2EuAi9AGEBo0_Iw", "name": "הרב ניר בן ארצי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/y7ofed1JHVgD3mlGwJO7tfTgIeL1tCb1vMRSafS2bPkffn_4wjvQqZkmU4NG4MpuIzfFZ9KC1rY=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UC1MaeVo57Vf_XWRJw4QwmZg", "name": "הרב בן ציון מוצפי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/gJ3skxwrjono-7D2qyX9WWtZhNgwuqjNiuixV46q59f1GL9n-0WnzzIk56TLP6cv87dwwLu8Zw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCxNUR-6PmmAPNw0r1wxZeTg", "name": "הרב ישראל נסים לוגסי", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/RX5wn5vQRcUC1MdGri8uv-rqccIP_gAEOxXqFFoF5qVxysKwFwSJ7koepIEVB_kA0cOHz3PuKyI=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCfAwe_LiamGmzE830YT_3gw", "name": "הרב יוסף אלנקווה", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_k6TEllpQ6QAwX244pXef8zUUpmtsWwZNhW0RsLLkty4Fo=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UClBhSxldYdUdpGTW2RzyMcw", "name": "הלכה יומית – הרב יצחק יוסף", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lsOvSObu5PPfyTG1aiRSuXq6ghoLd1R-rNNM3Wrp5IcA=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCAlf_G8EQqO0JUVC1thOZVw", "name": "יחווה דעת – הרב דוד יוסף", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/ZND9UasM7VbHpoFQ4_qvHRWpM5-R7YeO9mYfay4Z_WVww2Y9Voe9HZrJ4N-zeSh7hcSUlbW9Hg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCcab_izGa2LRmb64b1gaCwg", "name": "מורשת מרן – הרב עובדיה יוסף", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/sBvL4mu4k20W6EEmL3ARVcArufkDEu60wuQu8SP_El8Tyf9NZU-PtAe4aNd6y6k3chJofAP_-w=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCEAZVyOtukIOH4BJ3gHKdng", "name": "ערוץ מאיר", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/O-Dx2JmST1byxtrjNlpI5257AA4ABeCh5LjUa5to57AnuN9SYXs9FAiomO02IwDd1iBkh3FFKQ=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCvN2Sx3pTOFBdi3RXOo8S1Q", "name": "דרשו", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/UxJYthdlAQWcR2-pc4pLi5WPXIFO2y_zwFt2tW8aMnjiyUWSmhBvShQ3osVGk0PxCX7ZmSlUgw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCzcBbfqNUNyC3Vd0SGBTi_Q", "name": "ערכים", "category": "רבנים ותורה", "avatar": "https://yt3.googleusercontent.com/CoSuhAZHg_bO-4DFkEj0WpzAXAd-3EkfdamTqIlt3XVBY2UhFl9vwxNjJLiH-9NwmVXSUK4Fbg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCu3EnsblzJsaLa5cqNxRqeQ", "name": "יאיר אלייצור", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/P-oFbkKUFGF20FIKI9pPq1mjie4MtvlQXKoCh1xd8l0ataNuePuAC1TtgQNSarzaZ_kmpa42ZA=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCHwxQ7twj_VWIPMcJ3Zdyqg", "name": "ישי ריבו", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/YKyQ8xzpfJT4VX-d3Tjd3jlVjNtzWfB7LyEugdV5P0bi2kwGYiIIvBpqR_GE2819dPVypwQ_UA=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCYCWdJniUxe41JbVwO0_SLA", "name": "אברהם פריד", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/ZujO1PNuRXQPt5HRzvBgmNMzjqSXMYnngqVDxNRbNSnpgd-fSYOsSBEPsr1QYwA43Yv8Wo-dcw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UC_vOeqbvaSt_P5haPc03oNQ", "name": "מרדכי בן דוד", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/UJL9fa-heAnpDVOMuoGOQVwpbIL7bXoAksRZkM1zQTMbM8ujOVhvRK30fmjCsmBHTOD-KdXtgg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCxvYf2PZyp5_BC_pKXL85mQ", "name": "חיים ישראל", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/gCRE_9YrSzOeIkM6C1XchOeLIcrjoaw9rjT0AjQ6R5XRnq-bcUYG8XCGFE1PR_moQudv-pU4=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UC-iTQfrv8pVLjlErZquyJ6Q", "name": "יעקב שוואקי", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/ZphKSRProQjC6eJnIQBI4Wg4ZypVm5KK4RsZ4rz5g0WZmaCoSartHrlXsSTX80P51uXTFFmsjgU=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCjh-noHUsafx_CSiieHNXFg", "name": "מוטי שטיינמץ", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/fO474SI9aOCPz1TzVe6ja3ER9vP4s8qp7Ng4pvbDnQFpxZnMc_ZwUiHz9RLvoj3uZuRP_tFBYw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCefarW8iWzuNO7NedV-om-w", "name": "בני פרידמן", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_na7r7sFqYQVCuNwCAkiO4-RWpyQ06bzB-fV2n1tnDIYDk=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCb2w826w2GmMdZBqh8T0wQw", "name": "עקיבא", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/A6JaAoIArtavxDODaQcdl1Z0mr82MFYBtPXBegrKwwqSD0VVo0Fyd7jlWONhZ4-N-E99UDZ0Uw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCqvWt8C9EwztYQMvhRUe-xA", "name": "שולי רנד", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/EIqGCYghj0f0ueJHWWO0GAlQnfiBL0R78laOFjISJErF1zhCTO197R6qIoS6vd3r-jW1aQoIqg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCFAJIV6f49URx_8ZB9mFv5Q", "name": "יונתן רזאל", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/UYcaUYCA83JccGKvHLFhPkg4KcgcgpfDN1JMZZtLZ2eYph3B9akbeEfqpuiDUoTXVcVtosatOLk=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCdmrPjdNRKCdWYmLd3xi5nw", "name": "אבי אילסון", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/2_IH_YYS7RuXtqHLKUcO0XDEmDC7hBaxR4XfFGGjb9HyHRHD9IPnY788Em5BayPR6wMl-Htaeg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCiZXqxS2Bg7zRlXeOViIaIg", "name": "מקהלת מלכות", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/h0NaFcWAXUjjuWe8KUEWS2OlLX-VOxBqCl-9ABhSNBgxzH8GBQNOd47B2P1_X3RKnwgg1lOIaZk=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UClpw0oWNakQBOm152wgB9FQ", "name": "בערי וובר", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/NQc7oae405h9NQVPklCcru67QTb4QKxTrEEK7ES-KpA5O_DSYdUCHVZlN4mqEW_oGV9IskY_jQ=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCA5DZvGtE9DChiczMl_Q8sg", "name": "ליפא שמעלצר", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/R2-I45En5hPXHCDGG0ioL5WN-6qS76LLEPgqW0LE3b2X-LjoczznDTHgWyHKERTLkYQktMBIsg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCdZH8lei0vVw53zvSwctoLg", "name": "ישי לפידות", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mEZ_koVKGdrWEXnmVoRxJRr4fXu5sLKTwIHFoSFmG31Q=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCp2BDktRg61cfmy0XOzANzA", "name": "דודי קאליש", "category": "זמרים", "avatar": "https://yt3.googleusercontent.com/QOw8B9q22Lnj5t_AbzyWiiRHfZEYKfaNdnxOkYChu9MdWCaTrENGlvJpPsIu1kiisO4oew9TYg=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCbEKcU9ZJzDKJg232jNXLQA", "name": "הידברות ילדים", "category": "ילדים", "avatar": "https://yt3.googleusercontent.com/kSlW3vjv2jH2TRRFMhySKhTgbiQnq-BkEF9fk4eQY9-r31c37nsNiA26V8zngBIQOo4kOavdmw=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCV6xoqUxJzkWwCbDmEwMSYw", "name": "ערוץ מאיר לילדים", "category": "ילדים", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lKIt6-Y9O8T5-fKOJ6U3op_8ow-Yot1XR5OIKZFpYPSrA=s176-c-k-c0x00ffffff-no-rj"},
+    {"id": "UCANGrrQ-I433RmIUcUPXl8A", "name": "מכון מאיר – טוביה ואסי", "category": "ילדים", "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_klqJIk1ZqmIM4mOF4Rxid2dPhmP533Y7Lcs37m2zw=s176-c-k-c0x00ffffff-no-rj"}
   ],
   "playlists": [
     {
       "name": "טוביה ואסי – סיפורים לילדים",
       "channel": "UCANGrrQ-I433RmIUcUPXl8A",
-      "videos": ["9d5PzraJbaY", "O8Q4n01qsdA", "tzDGMQzlPNs", "dSCCSox9UnY", "aqEN1-Yxi28", "6nMOjB-fu7k"]
+      "videos": [
+        "9d5PzraJbaY",
+        "O8Q4n01qsdA",
+        "tzDGMQzlPNs",
+        "dSCCSox9UnY",
+        "aqEN1-Yxi28",
+        "6nMOjB-fu7k"
+      ]
     },
     {
       "name": "חגים ומועדים",
       "channel": "UCANGrrQ-I433RmIUcUPXl8A",
-      "videos": ["9qqUmorLdOs", "S79ZjzXIJlI", "XLN6GArXq-w", "mBE2V4brcJg", "tC_Lj8r3Xv8", "n4XV3NUYOKQ"]
-    },
-    {
-      "name": "Front and Center",
-      "channel": "UC4Y96jzMStUnAFRVaoHIFsg",
-      "youtube": "PL7QvdQ2505Al0jsKwSzAJ3KY9cHwIexAG"
+      "videos": [
+        "9qqUmorLdOs",
+        "S79ZjzXIJlI",
+        "XLN6GArXq-w",
+        "mBE2V4brcJg",
+        "tC_Lj8r3Xv8",
+        "n4XV3NUYOKQ"
+      ]
     }
   ]
 }
