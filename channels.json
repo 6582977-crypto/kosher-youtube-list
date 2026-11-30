@@ -1,0 +1,23 @@
+{
+  "channels": [
+    { "id": "UCANGrrQ-I433RmIUcUPXl8A", "name": "מכון מאיר" },
+    { "id": "UC4Y96jzMStUnAFRVaoHIFsg", "name": "הידברות TV" }
+  ],
+  "playlists": [
+    {
+      "name": "טוביה ואסי – סיפורים לילדים",
+      "channel": "UCANGrrQ-I433RmIUcUPXl8A",
+      "videos": ["9d5PzraJbaY", "O8Q4n01qsdA", "tzDGMQzlPNs", "dSCCSox9UnY", "aqEN1-Yxi28", "6nMOjB-fu7k"]
+    },
+    {
+      "name": "חגים ומועדים",
+      "channel": "UCANGrrQ-I433RmIUcUPXl8A",
+      "videos": ["9qqUmorLdOs", "S79ZjzXIJlI", "XLN6GArXq-w", "mBE2V4brcJg", "tC_Lj8r3Xv8", "n4XV3NUYOKQ"]
+    },
+    {
+      "name": "Front and Center",
+      "channel": "UC4Y96jzMStUnAFRVaoHIFsg",
+      "youtube": "PL7QvdQ2505Al0jsKwSzAJ3KY9cHwIexAG"
+    }
+  ]
+}
